@@ -17,7 +17,6 @@ Use Cases.
 Use Case Diagrams.
 BPMN.
 DFD.
-Component Diagram.
 Communication Diagram.
 Class Diagram.
 Component Diagram.
