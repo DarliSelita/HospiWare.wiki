@@ -9,7 +9,7 @@ In this week we learned about Non-Functional Requirements. They include Safety, 
 Now we started working on Use cases and use case diagrams. Use cases include the following as: Logging in the system, Changing Credentials, Creating new accounts, Creating new instances etc.
 ## Week 5.
 At this point we learned about the first type of diagrams, BPMN's. We started building three different diagrams in order to better conclude how our system is built.
-## week 6.
+## Week 6.
 In week 6 we learned about ERD (Entity Relationship Diagram) and DFD (Data Flow Diagram). Me and my group members  sketched a primitive ERD in order for us to be more flexible. We did the same for DFD's.
 ## Week 7.
 In this week we were introduced to activity and sequence diagrams. We divided our work and worked together to come up with both types of diagrams.
