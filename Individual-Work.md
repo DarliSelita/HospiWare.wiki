@@ -21,3 +21,4 @@ Component Diagram.
 Communication Diagram.
 Class Diagram.
 Component Diagram.
+Sequence Diagrams.
