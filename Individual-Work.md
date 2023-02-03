@@ -1,14 +1,14 @@
-Dervin Canta-
+1. Dervin Canta-
 ERD (Entity Relationship Diagram).
 Composite Structure Diagram.
 Interaction Overview Diagram.
 Object Diagram.
-Keti Stafa-
+2. Keti Stafa-
 Non-Functional Requirements.
 Activity Diagram.
 Package Diagram.
 State Diagrams.
-Darling Selita-
+3.Darling Selita-
 Project Overview
 Functional Requirements.
 Use Cases.
